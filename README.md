@@ -1,6 +1,6 @@
 # Water Quality Prediction and Analysis Using Machine Learning
 
-**Project Context:** VOIS AICTE Batch 2 (2026–2027) — College Major Project
+**Project Context:** VOIS AICTE Batch 2 (2026–2027) 
 
 ## Project Introduction
 Access to safe drinking water is vital for public health. This project builds a beginner-friendly, leak-free Machine Learning classification system that analyzes chemical and physical water measurements and predicts whether a water sample is **Potable (`1`)** or **Non-potable (`0`)**, paired with an interactive **Streamlit** web application.
